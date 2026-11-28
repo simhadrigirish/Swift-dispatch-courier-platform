@@ -1,0 +1,16 @@
+server: { port: 8081 }
+spring:
+ application: { name: auth-service }
+ datasource:
+  url: ${AUTH_DB_URL:jdbc:mysql://localhost:3306/swiftdispatch_auth?createDatabaseIfNotExist=true}
+  username: ${DB_USER:root}
+  password: ${DB_PASSWORD:root}
+ jpa:
+  hibernate: { ddl-auto: update }
+  open-in-view: false
+  properties.hibernate.format_sql: true
+eureka.client.service-url.defaultZone: http://localhost:8761/eureka/
+eureka.instance.prefer-ip-address: true
+app.jwt.secret: ${JWT_SECRET:change-this-demo-secret-key-to-a-long-random-32-byte-value}
+app.jwt.expiration-ms: 86400000
+management.endpoints.web.exposure.include: health,info

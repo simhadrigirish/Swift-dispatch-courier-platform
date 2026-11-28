@@ -1,0 +1,18 @@
+# Java build output
+**/target/
+*.class
+*.jar
+
+# Node/Vite dependencies and build output
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Logs and local IDE files
+*.log
+.idea/
